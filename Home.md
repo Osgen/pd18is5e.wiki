@@ -8,7 +8,7 @@ partícipes del proceso de apropiación del conocimiento
 C. Revalorar y reorientar la labor de las bibliotecas en la era del internet y las
 redes sociales.
 
-## CONTEXTTO
+## CONTEXTO
 El personal de la Biblioteca de Ciencias Sociales, preocupados por ofrecer mejores servicios de información, busca convertirse en facilitadores de contenidos novedosos y actualizados para sus usuarios nativos digitales. Una de estas ideas es convertirse en curadores de información digital y darse a la tarea de identificar y clasificar aquellos recursos de información que están disponibles en el internet y que puedan ser de interés para sus usuarios. Así surge la alianza con la Facultad de Telemática, para que a través del Proyecto Integrador se puedan desarrollar las herramientas de software que permitan gestionar los contenidos de estos repositorios digitales.
 
 ## EXPECTATIVAS
